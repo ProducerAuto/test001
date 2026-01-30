@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>朋友圈分析助手</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 页面顶部 -->
+        <header class="header">
+            <h1>朋友圈分析助手</h1>
+            <p>上传对方朋友圈截图，获取专业分析和交友建议</p>
+        </header>
+
+        <!-- 中间部分：图片上传区域 -->
+        <main class="main">
+            <section class="upload-section">
+                <div id="drop-area" class="drop-area">
+                    <div class="drop-area-content">
+                        <p>拖拽图片到此处上传</p>
+                        <p>或</p>
+                        <label for="file-input" class="upload-button">点击选择图片</label>
+                        <input type="file" id="file-input" accept="image/*" multiple hidden>
+                    </div>
+                </div>
+                <p class="upload-tip">请上传5张以上的朋友圈截图，支持JPG、PNG、WEBP格式</p>
+            </section>
+
+            <!-- 下部：已上传图片预览 -->
+            <section class="preview-section">
+                <h3>已上传图片 (<span id="image-count">0</span>/5+)</h3>
+                <div id="image-preview" class="image-preview"></div>
+            </section>
+
+            <!-- 底部：开始分析按钮 -->
+            <section class="analysis-section">
+                <button id="analyze-button" class="analyze-button" disabled>开始分析</button>
+            </section>
+
+            <!-- 分析完成后：分析结果展示区域 -->
+            <section id="result-section" class="result-section hidden">
+                <h3>分析结果</h3>
+                <div id="analysis-result" class="analysis-result">
+                    <!-- 分析结果将在这里显示 -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
